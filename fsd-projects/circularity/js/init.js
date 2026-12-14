@@ -35,11 +35,11 @@ var init = function (window) {
 
 
         // TODO 3 : Call the drawCircle() function
-     drawCircle()
-     drawCircle()
-     drawCircle()
-     drawCircle()
-     drawCircle()
+     drawCircle();
+     drawCircle();
+     drawCircle();
+     drawCircle();
+     drawCircle();
      
 
      
@@ -79,7 +79,7 @@ var init = function (window) {
         game.checkCirclePosition(circle[4]);
 
             // TODO 8 / TODO 9 : Iterate over the array
-           
+         for(var i = 0; i < circles.length; i++){
             
         }
     
